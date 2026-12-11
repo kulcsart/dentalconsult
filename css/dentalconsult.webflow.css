@@ -3609,3 +3609,11 @@ body {
     min-height: 48px;
   }
 }
+
+/* Mobil/tablet menü: 12 px-es bal eltartás a menüpontok szövege előtt */
+@media screen and (max-width: 991px) {
+  .navbar11_link, .navbar11_dropdown-toggle {
+    padding-left: 12px;
+    padding-right: 1rem;
+  }
+}
