@@ -3600,3 +3600,12 @@ body {
 }
 
 
+
+/* SEO/mobil javítás (2026-12): nagyobb, könnyebben nyomható gombok mobilon */
+@media screen and (max-width: 767px) {
+  .button-primary, .button-secondary {
+    font-size: .875rem;
+    line-height: 32px;
+    min-height: 48px;
+  }
+}
