@@ -10,7 +10,7 @@
  * Üres kulcsnál az űrlap a hibaüzenetet mutatja (telefonszámmal), nem küld semmit.
  */
 (function () {
-  var ACCESS_KEY = "";
+  var ACCESS_KEY = "f7fd660b-0b1b-4785-a5aa-e1562dc2da06";
   var ENDPOINT = "https://api.web3forms.com/submit";
 
   function show(el, on) {
